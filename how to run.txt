@@ -1,0 +1,6 @@
+The Python scripts are here: "D:\PYTHON\Project-MWC"; we use 
+
+cd /d "D:\PYTHON\Project-MWC" to go to this drive, and then run the scripts as 
+
+python 1.py
+
